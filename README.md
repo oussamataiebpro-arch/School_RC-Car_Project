@@ -51,21 +51,7 @@ media/          photos and videos
 presentation/   slides (PDF and PowerPoint)
 ```
 
-## 🚀 Getting started
 
-**Website**
-
-```bash
-python -m http.server
-```
-
-Then open http://localhost:8000.
-
-**Hardware**
-
-1. Flash `arduino/voiture_nitro_telemetrie` to the car's ESP32.
-2. Put the car's MAC address in the controller code.
-3. Flash `arduino/manette_nitro_telemetrie` to the controller (Partition Scheme: **Huge APP**).
 
 ## 👥 Team
 
